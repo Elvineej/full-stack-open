@@ -1,0 +1,34 @@
+body {
+  margin: 20px;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}
+
+main {
+  max-width: 720px;
+}
+
+input {
+  padding: 4px;
+}
+
+button {
+  margin: 3px;
+  cursor: pointer;
+}
+
+.flag {
+  width: 160px;
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #ddd;
+}
+
+.weather-icon {
+  font-size: 40px;
+  vertical-align: middle;
+}
+
+[role="alert"] {
+  color: #b91c1c;
+}
