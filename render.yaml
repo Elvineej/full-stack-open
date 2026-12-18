@@ -1,0 +1,20 @@
+# Render Blueprint for the Part 3 phonebook.
+#
+# The backend serves the built frontend from part3/phonebook/dist, so this is
+# a single web service, not a separate frontend and API.
+#
+# MONGODB_URI is marked sync:false: Render asks for the value when the
+# blueprint is applied and keeps it out of this repository.
+
+services:
+  - type: web
+    name: fso-phonebook
+    runtime: node
+    plan: free
+    rootDir: part3/phonebook
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /info
+    envVars:
+      - key: MONGODB_URI
+        sync: false
