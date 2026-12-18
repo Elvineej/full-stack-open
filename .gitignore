@@ -155,3 +155,15 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Track the production build served by the Part 3 backend
+!/part3/phonebook/dist/
+!/part3/phonebook/dist/**
+
+# Persistent local verification artifacts
+.verification/
+playwright-report/
+test-results/
+
+# Local command exit markers
+*.exit
