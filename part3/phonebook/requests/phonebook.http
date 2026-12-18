@@ -1,0 +1,42 @@
+@baseUrl = http://localhost:3001
+
+### Retrieve all persons
+GET {{baseUrl}}/api/persons
+
+### Phonebook information
+GET {{baseUrl}}/info
+
+### Retrieve individual person
+GET {{baseUrl}}/api/persons/1
+
+### Missing person
+GET {{baseUrl}}/api/persons/nonexistent
+
+### Create person
+POST {{baseUrl}}/api/persons
+Content-Type: application/json
+
+{
+  "name": "Test Person",
+  "number": "040-1234567"
+}
+
+### Duplicate person
+POST {{baseUrl}}/api/persons
+Content-Type: application/json
+
+{
+  "name": "Arto Hellas",
+  "number": "040-1234567"
+}
+
+### Missing number
+POST {{baseUrl}}/api/persons
+Content-Type: application/json
+
+{
+  "name": "Missing Number"
+}
+
+### Delete initial contact
+DELETE {{baseUrl}}/api/persons/4
